@@ -3,12 +3,11 @@
 **Convert anything. Calculate everything.**
 
 Cosmo//Convert is a modern, responsive web toolkit for conversions and calculations, built with a clean dark interface and real-time data.
-
-## 🌐 Live Demo
+ 🌐 Live Demo
 
 **Live:** [(https://datainferno.github.io/cosmo-convert/)]
 
-## ✨ Features
+Features
 
 * Currency converter with live exchange rates
 * Cryptocurrency converter with live market data
@@ -22,7 +21,7 @@ Cosmo//Convert is a modern, responsive web toolkit for conversions and calculati
 * Clean, modern dark UI
 * SEO-friendly page structure
 
-## 🛠️ Built With
+ Tools Used
 
 * HTML5
 * CSS3
@@ -30,11 +29,11 @@ Cosmo//Convert is a modern, responsive web toolkit for conversions and calculati
 * REST APIs
 * GitHub Pages
 
-No frameworks or heavy dependencies — the project is built primarily with vanilla HTML, CSS and JavaScript.
+No frameworks or heavy dependencies — the project is static and is built primarily with vanilla HTML, CSS and JavaScript.
 
-## 📁 Project Structure
+ Project Structure
 
-```text
+```
 cosmo-convert/
 │
 ├── index.html
@@ -54,13 +53,13 @@ cosmo-convert/
     └── ...
 ```
 
-## 📊 Data
+Data
 
 Currency and cryptocurrency conversion features use external APIs to retrieve current market and exchange-rate data.
 
 Because exchange rates and cryptocurrency prices are market data, values may change continuously.
 
-## 🎯 Purpose
+ Purpose
 
 Cosmo//Convert was created as a practical web development project focused on:
 
@@ -72,7 +71,7 @@ Cosmo//Convert was created as a practical web development project focused on:
 * Search functionality
 * Real-world JavaScript applications
 
-## 🚀 Future Improvements
+ Future Improvements
 
 Possible future additions include:
 
@@ -83,11 +82,11 @@ Possible future additions include:
 * More advanced search and filtering
 * PWA support
 
-## 📄 License
+📄 License
 
 This project is available for educational and portfolio purposes.
 
 ---
 
-**Cosmo//Convert**
-*Convert anything. Calculate everything.*
+Cosmo//Convert
+
