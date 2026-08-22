@@ -1,0 +1,919 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Mass Converter — Cosmo//Convert</title>
+	<meta name="description" content="Convert weight and mass units instantly with Cosmo//Convert. Convert kilograms, grams, pounds, ounces and more with ease.">
+
+	<meta name="keywords" content="weight converter, mass converter, kg to lbs, pounds to kilograms, grams converter">
+
+	<meta name="robots" content="index, follow">
+
+    <!-- Google Font -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+
+    <!-- Global CSS -->
+
+    <link
+        rel="stylesheet"
+        href="../css/style.css"
+    >
+
+
+    <!-- Converter CSS -->
+
+    <link
+        rel="stylesheet"
+        href="../css/converter.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- =====================================================
+         AMBIENT BACKGROUND
+    ====================================================== -->
+
+    <div class="ambient ambient-one"></div>
+
+    <div class="ambient ambient-two"></div>
+
+    <div class="ambient ambient-three"></div>
+
+
+
+    <!-- =====================================================
+         NAVBAR
+    ====================================================== -->
+
+    <header class="navbar">
+
+        <div class="nav-container">
+
+
+            <a
+                href="../index.html"
+                class="logo"
+            >
+
+                <span class="logo-mark">
+                    C
+                </span>
+
+                <span>
+                    Cosmo<span class="logo-slash">//</span>Convert
+                </span>
+
+            </a>
+
+
+
+            <nav class="nav-links">
+
+                <a href="../index.html">
+                    Home
+                </a>
+
+                <a href="../index.html#tools">
+                    Tools
+                </a>
+
+                <a href="../index.html#popular">
+                    Popular
+                </a>
+
+            </nav>
+
+
+
+            <div class="nav-actions">
+
+                <button
+                    class="nav-icon"
+                    aria-label="Search"
+                    type="button"
+                >
+
+                    <svg viewBox="0 0 24 24">
+
+                        <circle
+                            cx="11"
+                            cy="11"
+                            r="6.5"
+                        ></circle>
+
+                        <path
+                            d="M16 16L21 21"
+                        ></path>
+
+                    </svg>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =====================================================
+         MAIN
+    ====================================================== -->
+
+    <main class="converter-page">
+
+
+        <!-- =================================================
+             HERO
+        ================================================== -->
+
+        <section class="converter-hero">
+
+
+            <div class="converter-breadcrumb">
+
+                <a href="../index.html">
+                    Cosmo//Convert
+                </a>
+
+                <span>/</span>
+
+                <span>
+                    Mass
+                </span>
+
+            </div>
+
+
+
+            <div class="converter-label">
+
+                <span class="eyebrow-dot"></span>
+
+                MASS CONVERTER
+
+            </div>
+
+
+
+            <h1>
+
+                Mass
+                <span>Converter.</span>
+
+            </h1>
+
+
+
+            <p>
+
+                Convert mass instantly between metric,
+                imperial and specialized units.
+
+            </p>
+
+        </section>
+
+
+
+        <!-- =================================================
+             CONVERTER WORKSPACE
+        ================================================== -->
+
+        <section class="converter-workspace">
+
+
+            <!-- =================================================
+                 FROM
+            ================================================== -->
+
+            <div class="number-panel">
+
+
+                <div class="panel-header">
+
+                    <div>
+
+                        <span class="panel-label">
+                            FROM
+                        </span>
+
+                        <strong id="fromName">
+                            Kilogram
+                        </strong>
+
+                    </div>
+
+
+                    <div
+                        class="base-indicator"
+                        id="fromUnit"
+                    >
+                        kg
+                    </div>
+
+                </div>
+
+
+
+                <input
+                    type="text"
+                    id="fromInput"
+                    class="number-input"
+                    placeholder="Enter a value..."
+                    inputmode="decimal"
+                    autocomplete="off"
+                    spellcheck="false"
+                >
+
+
+
+                <div class="panel-footer">
+
+                    <span id="inputStatus">
+                        Waiting for input
+                    </span>
+
+
+                    <button
+                        id="clearButton"
+                        class="panel-action"
+                        type="button"
+                    >
+                        Clear
+                    </button>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 SWAP
+            ================================================== -->
+
+            <div class="swap-container">
+
+                <button
+                    id="swapButton"
+                    class="swap-button"
+                    type="button"
+                    aria-label="Swap units"
+                >
+
+                    <span>
+                        ⇅
+                    </span>
+
+                </button>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 TO
+            ================================================== -->
+
+            <div class="number-panel result-panel">
+
+
+                <div class="panel-header">
+
+                    <div>
+
+                        <span class="panel-label">
+                            TO
+                        </span>
+
+                        <strong id="toName">
+                            Pound
+                        </strong>
+
+                    </div>
+
+
+                    <div
+                        class="base-indicator"
+                        id="toUnit"
+                    >
+                        lb
+                    </div>
+
+                </div>
+
+
+
+                <div
+                    id="resultOutput"
+                    class="number-result"
+                >
+
+                    <span class="result-placeholder">
+                        Result will appear here
+                    </span>
+
+                </div>
+
+
+
+                <div class="panel-footer">
+
+                    <span id="resultStatus">
+                        No result
+                    </span>
+
+
+                    <button
+                        id="copyButton"
+                        class="panel-action"
+                        type="button"
+                    >
+                        Copy
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             UNIT SELECTORS
+        ================================================== -->
+
+        <section class="base-selector-section">
+
+
+            <!-- =================================================
+                 INPUT UNIT
+            ================================================== -->
+
+            <div class="selector-group">
+
+                <span class="selector-title">
+                    INPUT UNIT
+                </span>
+
+
+                <div
+                    class="base-options"
+                    id="fromOptions"
+                >
+
+
+                    <button
+                        class="base-option"
+                        data-unit="ug"
+                        type="button"
+                    >
+                        <span>µG</span>
+                    </button>
+
+
+                    <button
+                        class="base-option"
+                        data-unit="mg"
+                        type="button"
+                    >
+                        <span>MG</span>
+                    </button>
+
+
+                    <button
+                        class="base-option"
+                        data-unit="g"
+                        type="button"
+                    >
+                        <span>G</span>
+                    </button>
+
+
+                    <button
+                        class="base-option active"
+                        data-unit="kg"
+                        type="button"
+                    >
+                        <span>KG</span>
+                    </button>
+
+
+                    <button
+                        class="base-option"
+                        data-unit="t"
+                        type="button"
+                    >
+                        <span>T</span>
+                    </button>
+
+
+                    <button
+                        class="base-option"
+                        data-unit="oz"
+                        type="button"
+                    >
+                        <span>OZ</span>
+                    </button>
+
+
+                    <button
+                        class="base-option"
+                        data-unit="lb"
+                        type="button"
+                    >
+                        <span>LB</span>
+                    </button>
+
+
+                    <button
+                        class="base-option"
+                        data-unit="st"
+                        type="button"
+                    >
+                        <span>ST</span>
+                    </button>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 OUTPUT UNIT
+            ================================================== -->
+
+            <div class="selector-group">
+
+                <span class="selector-title">
+                    OUTPUT UNIT
+                </span>
+
+
+                <div
+                    class="base-options"
+                    id="toOptions"
+                >
+
+
+                    <button
+                        class="base-option"
+                        data-unit="ug"
+                        type="button"
+                    >
+                        <span>µG</span>
+                    </button>
+
+
+                    <button
+                        class="base-option"
+                        data-unit="mg"
+                        type="button"
+                    >
+                        <span>MG</span>
+                    </button>
+
+
+                    <button
+                        class="base-option"
+                        data-unit="g"
+                        type="button"
+                    >
+                        <span>G</span>
+                    </button>
+
+
+                    <button
+                        class="base-option"
+                        data-unit="kg"
+                        type="button"
+                    >
+                        <span>KG</span>
+                    </button>
+
+
+                    <button
+                        class="base-option active"
+                        data-unit="lb"
+                        type="button"
+                    >
+                        <span>LB</span>
+                    </button>
+
+
+                    <button
+                        class="base-option"
+                        data-unit="oz"
+                        type="button"
+                    >
+                        <span>OZ</span>
+                    </button>
+
+
+                    <button
+                        class="base-option"
+                        data-unit="st"
+                        type="button"
+                    >
+                        <span>ST</span>
+                    </button>
+
+
+                    <button
+                        class="base-option"
+                        data-unit="t"
+                        type="button"
+                    >
+                        <span>T</span>
+                    </button>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 MORE UNITS
+            ================================================== -->
+
+            <div class="more-units">
+
+
+                <button
+                    class="more-units-toggle"
+                    id="moreUnitsToggle"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="moreUnitsPanel"
+                >
+
+                    <span class="more-units-title">
+
+                        <span class="more-units-plus">
+                            +
+                        </span>
+
+                        MORE UNITS
+
+                    </span>
+
+
+                    <span class="more-units-arrow">
+                        ↓
+                    </span>
+
+                </button>
+
+
+
+                <div
+                    class="more-units-panel"
+                    id="moreUnitsPanel"
+                >
+
+
+                    <!-- =================================================
+                         PRECISION
+                    ================================================== -->
+
+                    <div class="extended-unit-group">
+
+                        <span class="extended-unit-title">
+                            PRECISION
+                        </span>
+
+
+                        <div class="extended-unit-options">
+
+
+                            <button
+                                class="extended-unit"
+                                data-unit="ct"
+                                type="button"
+                            >
+
+                                <strong>
+                                    CT
+                                </strong>
+
+                                <span>
+                                    Carat
+                                </span>
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- =================================================
+                         IMPERIAL
+                    ================================================== -->
+
+                    <div class="extended-unit-group">
+
+                        <span class="extended-unit-title">
+                            IMPERIAL
+                        </span>
+
+
+                        <div class="extended-unit-options">
+
+
+                            <button
+                                class="extended-unit"
+                                data-unit="ust"
+                                type="button"
+                            >
+
+                                <strong>
+                                    US T
+                                </strong>
+
+                                <span>
+                                    US Short Ton
+                                </span>
+
+                            </button>
+
+
+
+                            <button
+                                class="extended-unit"
+                                data-unit="lt"
+                                type="button"
+                            >
+
+                                <strong>
+                                    LT
+                                </strong>
+
+                                <span>
+                                    Imperial Long Ton
+                                </span>
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- =================================================
+                         UNIT ACTION MENU
+                    ================================================== -->
+
+                    <div
+                        class="unit-action-menu"
+                        id="unitActionMenu"
+                    >
+
+
+                        <div class="unit-action-header">
+
+                            <span id="selectedUnitName">
+                                Carat
+                            </span>
+
+
+                            <button
+                                class="unit-action-close"
+                                id="unitActionClose"
+                                type="button"
+                                aria-label="Close"
+                            >
+                                ×
+                            </button>
+
+                        </div>
+
+
+
+                        <div class="unit-action-buttons">
+
+
+                            <button
+                                id="useAsFrom"
+                                type="button"
+                            >
+
+                                <span>
+                                    FROM
+                                </span>
+
+                                <small>
+                                    Use as input
+                                </small>
+
+                            </button>
+
+
+
+                            <button
+                                id="useAsTo"
+                                type="button"
+                            >
+
+                                <span>
+                                    TO
+                                </span>
+
+                                <small>
+                                    Use as output
+                                </small>
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             INFORMATION
+        ================================================== -->
+
+        <section class="converter-info">
+
+
+            <div class="info-card">
+
+                <span class="section-label">
+                    MASS SYSTEM
+                </span>
+
+
+                <h2>
+
+                    From micrograms
+                    <span>to tons.</span>
+
+                </h2>
+
+
+                <p>
+
+                    MASS//TOOLS uses kilograms as the internal
+                    reference unit, allowing every supported
+                    mass unit to communicate through the same
+                    conversion engine.
+
+                </p>
+
+            </div>
+
+
+
+            <div class="info-card">
+
+                <span class="section-label">
+                    AVAILABLE
+                </span>
+
+
+                <div class="supported-bases">
+
+                    <span>
+                        µG
+                    </span>
+
+                    <span>
+                        MG
+                    </span>
+
+                    <span>
+                        G
+                    </span>
+
+                    <span>
+                        KG
+                    </span>
+
+                    <span>
+                        T
+                    </span>
+
+                    <span>
+                        OZ
+                    </span>
+
+                    <span>
+                        LB
+                    </span>
+
+                    <span>
+                        ST
+                    </span>
+
+                    <span>
+                        CT
+                    </span>
+
+                    <span>
+                        US T
+                    </span>
+
+                    <span>
+                        LT
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+
+    <footer class="footer">
+
+        <div class="footer-inner">
+
+
+            <div class="footer-brand">
+
+                <span class="logo-mark">
+                    C
+                </span>
+
+
+                <span>
+                    Cosmo<span class="logo-slash">//</span>Convert
+                </span>
+
+            </div>
+
+
+            <p>
+                Convert anything. Calculate everything.
+            </p>
+
+
+            <span class="footer-copy">
+                © 2026 Cosmo//Convert
+            </span>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+    ====================================================== -->
+
+    <script src="../js/app.js"></script>
+
+    <script src="../js/mass.js"></script>
+
+
+</body>
+
+</html>

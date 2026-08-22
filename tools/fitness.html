@@ -1,0 +1,1633 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Fitness Tools — Cosmo//Convert</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="../css/style.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="../css/converter.css"
+    >
+
+</head>
+
+<body>
+
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+    <div class="ambient ambient-three"></div>
+
+
+    <!-- =====================================================
+         NAVBAR
+    ====================================================== -->
+
+    <header class="navbar">
+
+        <div class="nav-container">
+
+            <a href="../index.html" class="logo">
+
+                <span class="logo-mark">C</span>
+
+                <span>
+                    Cosmo<span class="logo-slash">//</span>Convert
+                </span>
+
+            </a>
+
+
+            <nav class="nav-links">
+
+                <a href="../index.html">
+                    Home
+                </a>
+
+                <a href="../index.html#tools">
+                    Tools
+                </a>
+
+                <a href="../index.html#popular">
+                    Popular
+                </a>
+
+            </nav>
+
+
+            <div class="nav-actions">
+
+                <button
+                    class="nav-icon"
+                    type="button"
+                    aria-label="Search"
+                >
+
+                    <svg viewBox="0 0 24 24">
+
+                        <circle
+                            cx="11"
+                            cy="11"
+                            r="6.5"
+                        ></circle>
+
+                        <path d="M16 16L21 21"></path>
+
+                    </svg>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- =====================================================
+         MAIN
+    ====================================================== -->
+
+    <main class="converter-page">
+
+
+        <!-- =================================================
+             HERO
+        ================================================== -->
+
+        <section class="converter-hero">
+
+            <div class="converter-breadcrumb">
+
+                <a href="../index.html">
+                    Cosmo//Convert
+                </a>
+
+                <span>/</span>
+
+                <span>
+                    Fitness
+                </span>
+
+            </div>
+
+
+            <div class="converter-label">
+
+                <span class="eyebrow-dot"></span>
+
+                FITNESS TOOLS
+
+            </div>
+
+
+            <h1>
+                Fitness <span>Calculators.</span>
+            </h1>
+
+
+            <p>
+                Calculate BMI, TDEE, macros, protein needs,
+                activity calories and estimated one rep max.
+            </p>
+
+        </section>
+
+
+
+        <!-- =================================================
+             TOOL NAVIGATION
+        ================================================== -->
+
+        <section class="fitness-tool-nav">
+
+            <a href="#bmiTool">
+                BMI
+            </a>
+
+            <a href="#tdeeTool">
+                TDEE
+            </a>
+
+            <a href="#macroTool">
+                Macros
+            </a>
+
+            <a href="#proteinTool">
+                Protein
+            </a>
+
+            <a href="#calorieTool">
+                Calories
+            </a>
+
+            <a href="#oneRepTool">
+                One Rep Max
+            </a>
+
+        </section>
+
+
+
+        <!-- =================================================
+             BMI
+        ================================================== -->
+
+        <section
+            id="bmiTool"
+            class="fitness-tool-section"
+        >
+
+            <div class="tool-section-heading">
+
+                <span class="section-label">
+                    FITNESS TOOL 01
+                </span>
+
+                <h2>
+                    BMI <span>Calculator.</span>
+                </h2>
+
+                <p>
+                    Calculate your Body Mass Index from
+                    your height and weight.
+                </p>
+
+            </div>
+
+
+            <div class="fitness-form">
+
+                <div class="fitness-grid">
+
+                    <div class="fitness-field">
+
+                        <label>
+                            HEIGHT (CM)
+                        </label>
+
+                        <input
+                            id="bmiHeightInput"
+                            type="number"
+                            class="number-input"
+                            placeholder="Height"
+                            min="50"
+                            max="300"
+                            step="0.1"
+                        >
+
+                    </div>
+
+
+                    <div class="fitness-field">
+
+                        <label>
+                            WEIGHT (KG)
+                        </label>
+
+                        <input
+                            id="bmiWeightInput"
+                            type="number"
+                            class="number-input"
+                            placeholder="Weight"
+                            min="20"
+                            max="500"
+                            step="0.1"
+                        >
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="fitness-actions">
+
+                <button
+                    id="bmiCalculate"
+                    class="fitness-button"
+                    type="button"
+                >
+                    Calculate BMI
+                </button>
+
+                <button
+                    id="bmiClear"
+                    class="panel-action"
+                    type="button"
+                >
+                    Clear
+                </button>
+
+            </div>
+
+
+            <section class="fitness-result">
+
+                <span class="section-label">
+                    YOUR BMI
+                </span>
+
+                <div
+                    id="bmiResult"
+                    class="fitness-result-number"
+                >
+                    —
+                </div>
+
+                <h2 id="bmiCategory">
+                    Enter your details
+                </h2>
+
+                <p id="bmiMessage">
+                    Your BMI result will appear here.
+                </p>
+
+            </section>
+
+        </section>
+
+
+
+        <!-- =================================================
+             TDEE
+        ================================================== -->
+
+        <section
+            id="tdeeTool"
+            class="fitness-tool-section"
+        >
+
+            <div class="tool-section-heading">
+
+                <span class="section-label">
+                    FITNESS TOOL 02
+                </span>
+
+                <h2>
+                    TDEE <span>Calculator.</span>
+                </h2>
+
+                <p>
+                    Estimate your Total Daily Energy Expenditure.
+                </p>
+
+            </div>
+
+
+            <div class="fitness-form">
+
+                <div class="fitness-grid">
+
+                    <div class="fitness-field">
+
+                        <label>
+                            AGE
+                        </label>
+
+                        <input
+                            id="tdeeAge"
+                            type="number"
+                            class="number-input"
+                            placeholder="Age"
+                            min="13"
+                            max="100"
+                        >
+
+                    </div>
+
+
+                    <div class="fitness-field">
+
+                        <label>
+                            HEIGHT (CM)
+                        </label>
+
+                        <input
+                            id="tdeeHeight"
+                            type="number"
+                            class="number-input"
+                            placeholder="Height"
+                            min="100"
+                            max="250"
+                            step="0.1"
+                        >
+
+                    </div>
+
+
+                    <div class="fitness-field">
+
+                        <label>
+                            WEIGHT (KG)
+                        </label>
+
+                        <input
+                            id="tdeeWeight"
+                            type="number"
+                            class="number-input"
+                            placeholder="Weight"
+                            min="25"
+                            max="400"
+                            step="0.1"
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <div class="radio-section">
+
+                    <span class="selector-title">
+                        SEX
+                    </span>
+
+                    <div class="radio-grid">
+
+                        <label class="radio-card">
+
+                            <input
+                                type="radio"
+                                name="tdeeSex"
+                                value="male"
+                                checked
+                            >
+
+                            <span class="radio-dot"></span>
+
+                            <span>
+                                Male
+                            </span>
+
+                        </label>
+
+
+                        <label class="radio-card">
+
+                            <input
+                                type="radio"
+                                name="tdeeSex"
+                                value="female"
+                            >
+
+                            <span class="radio-dot"></span>
+
+                            <span>
+                                Female
+                            </span>
+
+                        </label>
+
+                    </div>
+
+                </div>
+
+
+                <div class="radio-section">
+
+                    <span class="selector-title">
+                        ACTIVITY LEVEL
+                    </span>
+
+                    <div class="radio-grid activity-grid">
+
+                        <label class="radio-card">
+
+                            <input
+                                type="radio"
+                                name="tdeeActivity"
+                                value="1.2"
+                                checked
+                            >
+
+                            <span class="radio-dot"></span>
+
+                            <span>
+                                Sedentary
+                                <small>
+                                    Little or no exercise
+                                </small>
+                            </span>
+
+                        </label>
+
+
+                        <label class="radio-card">
+
+                            <input
+                                type="radio"
+                                name="tdeeActivity"
+                                value="1.375"
+                            >
+
+                            <span class="radio-dot"></span>
+
+                            <span>
+                                Lightly Active
+                                <small>
+                                    1–3 days/week
+                                </small>
+                            </span>
+
+                        </label>
+
+
+                        <label class="radio-card">
+
+                            <input
+                                type="radio"
+                                name="tdeeActivity"
+                                value="1.55"
+                            >
+
+                            <span class="radio-dot"></span>
+
+                            <span>
+                                Moderately Active
+                                <small>
+                                    3–5 days/week
+                                </small>
+                            </span>
+
+                        </label>
+
+
+                        <label class="radio-card">
+
+                            <input
+                                type="radio"
+                                name="tdeeActivity"
+                                value="1.725"
+                            >
+
+                            <span class="radio-dot"></span>
+
+                            <span>
+                                Very Active
+                                <small>
+                                    6–7 days/week
+                                </small>
+                            </span>
+
+                        </label>
+
+
+                        <label class="radio-card">
+
+                            <input
+                                type="radio"
+                                name="tdeeActivity"
+                                value="1.9"
+                            >
+
+                            <span class="radio-dot"></span>
+
+                            <span>
+                                Extra Active
+                                <small>
+                                    Very hard training
+                                </small>
+                            </span>
+
+                        </label>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="fitness-actions">
+
+                <button
+                    id="tdeeCalculate"
+                    class="fitness-button"
+                    type="button"
+                >
+                    Calculate TDEE
+                </button>
+
+                <button
+                    id="tdeeClear"
+                    class="panel-action"
+                    type="button"
+                >
+                    Clear
+                </button>
+
+            </div>
+
+
+            <section class="fitness-result">
+
+                <span class="section-label">
+                    DAILY ENERGY EXPENDITURE
+                </span>
+
+                <div
+                    id="tdeeResult"
+                    class="fitness-result-number"
+                >
+                    —
+                </div>
+
+                <h2>
+                    calories / day
+                </h2>
+
+                <p id="tdeeMessage">
+                    Enter your details to calculate your TDEE.
+                </p>
+
+            </section>
+
+        </section>
+
+
+
+        <!-- =================================================
+             MACROS
+        ================================================== -->
+
+        <section
+            id="macroTool"
+            class="fitness-tool-section"
+        >
+
+            <div class="tool-section-heading">
+
+                <span class="section-label">
+                    FITNESS TOOL 03
+                </span>
+
+                <h2>
+                    Macro <span>Calculator.</span>
+                </h2>
+
+                <p>
+                    Estimate your daily calories and
+                    macronutrient targets.
+                </p>
+
+            </div>
+
+
+            <div class="fitness-form">
+
+                <div class="fitness-grid">
+
+                    <div class="fitness-field">
+
+                        <label>
+                            TDEE
+                        </label>
+
+                        <input
+                            id="macroTdee"
+                            type="number"
+                            class="number-input"
+                            placeholder="Calories / day"
+                            min="500"
+                            max="10000"
+                        >
+
+                    </div>
+
+
+                    <div class="fitness-field">
+
+                        <label>
+                            WEIGHT (KG)
+                        </label>
+
+                        <input
+                            id="macroWeight"
+                            type="number"
+                            class="number-input"
+                            placeholder="Weight"
+                            min="25"
+                            max="400"
+                            step="0.1"
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <div class="radio-section">
+
+                    <span class="selector-title">
+                        GOAL
+                    </span>
+
+                    <div class="radio-grid">
+
+                        <label class="radio-card">
+
+                            <input
+                                type="radio"
+                                name="macroGoal"
+                                value="cut"
+                                checked
+                            >
+
+                            <span class="radio-dot"></span>
+
+                            <span>
+                                Fat Loss
+                                <small>
+                                    −20% calories
+                                </small>
+                            </span>
+
+                        </label>
+
+
+                        <label class="radio-card">
+
+                            <input
+                                type="radio"
+                                name="macroGoal"
+                                value="maintain"
+                            >
+
+                            <span class="radio-dot"></span>
+
+                            <span>
+                                Maintain
+                                <small>
+                                    Estimated TDEE
+                                </small>
+                            </span>
+
+                        </label>
+
+
+                        <label class="radio-card">
+
+                            <input
+                                type="radio"
+                                name="macroGoal"
+                                value="bulk"
+                            >
+
+                            <span class="radio-dot"></span>
+
+                            <span>
+                                Muscle Gain
+                                <small>
+                                    +10% calories
+                                </small>
+                            </span>
+
+                        </label>
+
+                    </div>
+
+                </div>
+
+
+                <div class="radio-section">
+
+                    <span class="selector-title">
+                        PROTEIN TARGET
+                    </span>
+
+                    <div class="radio-grid">
+
+                        <label class="radio-card">
+
+                            <input
+                                type="radio"
+                                name="macroProtein"
+                                value="1.6"
+                                checked
+                            >
+
+                            <span class="radio-dot"></span>
+
+                            <span>
+                                1.6 g/kg
+                                <small>
+                                    Moderate
+                                </small>
+                            </span>
+
+                        </label>
+
+
+                        <label class="radio-card">
+
+                            <input
+                                type="radio"
+                                name="macroProtein"
+                                value="2"
+                            >
+
+                            <span class="radio-dot"></span>
+
+                            <span>
+                                2.0 g/kg
+                                <small>
+                                    High
+                                </small>
+                            </span>
+
+                        </label>
+
+
+                        <label class="radio-card">
+
+                            <input
+                                type="radio"
+                                name="macroProtein"
+                                value="2.2"
+                            >
+
+                            <span class="radio-dot"></span>
+
+                            <span>
+                                2.2 g/kg
+                                <small>
+                                    Very high
+                                </small>
+                            </span>
+
+                        </label>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="fitness-actions">
+
+                <button
+                    id="macroCalculate"
+                    class="fitness-button"
+                    type="button"
+                >
+                    Calculate Macros
+                </button>
+
+                <button
+                    id="macroClear"
+                    class="panel-action"
+                    type="button"
+                >
+                    Clear
+                </button>
+
+            </div>
+
+
+            <section class="macro-results">
+
+                <div class="macro-card">
+
+                    <span>
+                        CALORIES
+                    </span>
+
+                    <strong id="macroCalories">
+                        —
+                    </strong>
+
+                    <small>
+                        kcal / day
+                    </small>
+
+                </div>
+
+
+                <div class="macro-card">
+
+                    <span>
+                        PROTEIN
+                    </span>
+
+                    <strong id="macroProteinResult">
+                        —
+                    </strong>
+
+                    <small>
+                        grams / day
+                    </small>
+
+                </div>
+
+
+                <div class="macro-card">
+
+                    <span>
+                        CARBS
+                    </span>
+
+                    <strong id="macroCarbs">
+                        —
+                    </strong>
+
+                    <small>
+                        grams / day
+                    </small>
+
+                </div>
+
+
+                <div class="macro-card">
+
+                    <span>
+                        FATS
+                    </span>
+
+                    <strong id="macroFats">
+                        —
+                    </strong>
+
+                    <small>
+                        grams / day
+                    </small>
+
+                </div>
+
+            </section>
+
+        </section>
+
+
+
+        <!-- =================================================
+             PROTEIN
+        ================================================== -->
+
+        <section
+            id="proteinTool"
+            class="fitness-tool-section"
+        >
+
+            <div class="tool-section-heading">
+
+                <span class="section-label">
+                    FITNESS TOOL 04
+                </span>
+
+                <h2>
+                    Protein <span>Calculator.</span>
+                </h2>
+
+                <p>
+                    Estimate a daily protein target based
+                    on your body weight and goal.
+                </p>
+
+            </div>
+
+
+            <div class="fitness-form">
+
+                <div class="fitness-grid">
+
+                    <div class="fitness-field">
+
+                        <label>
+                            BODY WEIGHT (KG)
+                        </label>
+
+                        <input
+                            id="proteinWeight"
+                            type="number"
+                            class="number-input"
+                            placeholder="Weight"
+                            min="25"
+                            max="400"
+                            step="0.1"
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <div class="radio-section">
+
+                    <span class="selector-title">
+                        ACTIVITY / GOAL
+                    </span>
+
+                    <div class="radio-grid">
+
+                        <label class="radio-card">
+
+                            <input
+                                type="radio"
+                                name="proteinTarget"
+                                value="1.2"
+                            >
+
+                            <span class="radio-dot"></span>
+
+                            <span>
+                                General
+                                <small>
+                                    1.2 g/kg
+                                </small>
+                            </span>
+
+                        </label>
+
+
+                        <label class="radio-card">
+
+                            <input
+                                type="radio"
+                                name="proteinTarget"
+                                value="1.6"
+                                checked
+                            >
+
+                            <span class="radio-dot"></span>
+
+                            <span>
+                                Active
+                                <small>
+                                    1.6 g/kg
+                                </small>
+                            </span>
+
+                        </label>
+
+
+                        <label class="radio-card">
+
+                            <input
+                                type="radio"
+                                name="proteinTarget"
+                                value="2"
+                            >
+
+                            <span class="radio-dot"></span>
+
+                            <span>
+                                Strength / Muscle
+                                <small>
+                                    2.0 g/kg
+                                </small>
+                            </span>
+
+                        </label>
+
+
+                        <label class="radio-card">
+
+                            <input
+                                type="radio"
+                                name="proteinTarget"
+                                value="2.2"
+                            >
+
+                            <span class="radio-dot"></span>
+
+                            <span>
+                                High Target
+                                <small>
+                                    2.2 g/kg
+                                </small>
+                            </span>
+
+                        </label>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="fitness-actions">
+
+                <button
+                    id="proteinCalculate"
+                    class="fitness-button"
+                    type="button"
+                >
+                    Calculate Protein
+                </button>
+
+                <button
+                    id="proteinClear"
+                    class="panel-action"
+                    type="button"
+                >
+                    Clear
+                </button>
+
+            </div>
+
+
+            <section class="fitness-result">
+
+                <span class="section-label">
+                    DAILY PROTEIN TARGET
+                </span>
+
+                <div
+                    id="proteinResult"
+                    class="fitness-result-number"
+                >
+                    —
+                </div>
+
+                <h2>
+                    grams / day
+                </h2>
+
+                <p id="proteinMessage">
+                    Enter your weight to calculate your target.
+                </p>
+
+            </section>
+
+        </section>
+
+
+
+        <!-- =================================================
+             ACTIVITY CALORIES
+        ================================================== -->
+
+        <section
+            id="calorieTool"
+            class="fitness-tool-section"
+        >
+
+            <div class="tool-section-heading">
+
+                <span class="section-label">
+                    FITNESS TOOL 05
+                </span>
+
+                <h2>
+                    Activity <span>Calories.</span>
+                </h2>
+
+                <p>
+                    Estimate calories burned from activity,
+                    duration and body weight.
+                </p>
+
+            </div>
+
+
+            <div class="fitness-form">
+
+                <div class="fitness-grid">
+
+                    <div class="fitness-field">
+
+                        <label>
+                            BODY WEIGHT (KG)
+                        </label>
+
+                        <input
+                            id="calorieWeight"
+                            type="number"
+                            class="number-input"
+                            placeholder="Weight"
+                            min="25"
+                            max="400"
+                            step="0.1"
+                        >
+
+                    </div>
+
+
+                    <div class="fitness-field">
+
+                        <label>
+                            DURATION (MIN)
+                        </label>
+
+                        <input
+                            id="calorieDuration"
+                            type="number"
+                            class="number-input"
+                            placeholder="Minutes"
+                            min="1"
+                            max="1440"
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <div class="radio-section">
+
+                    <span class="selector-title">
+                        ACTIVITY
+                    </span>
+
+                    <div class="radio-grid activity-grid">
+
+                        <label class="radio-card">
+
+                            <input
+                                type="radio"
+                                name="calorieActivity"
+                                value="3.5"
+                                checked
+                            >
+
+                            <span class="radio-dot"></span>
+
+                            <span>
+                                Walking
+                                <small>
+                                    Moderate pace
+                                </small>
+                            </span>
+
+                        </label>
+
+
+                        <label class="radio-card">
+
+                            <input
+                                type="radio"
+                                name="calorieActivity"
+                                value="7"
+                            >
+
+                            <span class="radio-dot"></span>
+
+                            <span>
+                                Running
+                                <small>
+                                    Moderate pace
+                                </small>
+                            </span>
+
+                        </label>
+
+
+                        <label class="radio-card">
+
+                            <input
+                                type="radio"
+                                name="calorieActivity"
+                                value="8"
+                            >
+
+                            <span class="radio-dot"></span>
+
+                            <span>
+                                Cycling
+                                <small>
+                                    Moderate effort
+                                </small>
+                            </span>
+
+                        </label>
+
+
+                        <label class="radio-card">
+
+                            <input
+                                type="radio"
+                                name="calorieActivity"
+                                value="6"
+                            >
+
+                            <span class="radio-dot"></span>
+
+                            <span>
+                                Weight Training
+                                <small>
+                                    Moderate effort
+                                </small>
+                            </span>
+
+                        </label>
+
+
+                        <label class="radio-card">
+
+                            <input
+                                type="radio"
+                                name="calorieActivity"
+                                value="10"
+                            >
+
+                            <span class="radio-dot"></span>
+
+                            <span>
+                                HIIT
+                                <small>
+                                    High intensity
+                                </small>
+                            </span>
+
+                        </label>
+
+
+                        <label class="radio-card">
+
+                            <input
+                                type="radio"
+                                name="calorieActivity"
+                                value="3"
+                            >
+
+                            <span class="radio-dot"></span>
+
+                            <span>
+                                Yoga
+                                <small>
+                                    General
+                                </small>
+                            </span>
+
+                        </label>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="fitness-actions">
+
+                <button
+                    id="calorieCalculate"
+                    class="fitness-button"
+                    type="button"
+                >
+                    Calculate Calories
+                </button>
+
+                <button
+                    id="calorieClear"
+                    class="panel-action"
+                    type="button"
+                >
+                    Clear
+                </button>
+
+            </div>
+
+
+            <section class="fitness-result">
+
+                <span class="section-label">
+                    ESTIMATED CALORIES BURNED
+                </span>
+
+                <div
+                    id="calorieResult"
+                    class="fitness-result-number"
+                >
+                    —
+                </div>
+
+                <h2>
+                    kcal
+                </h2>
+
+                <p id="calorieMessage">
+                    Enter your activity details.
+                </p>
+
+            </section>
+
+        </section>
+
+
+
+        <!-- =================================================
+             ONE REP MAX
+        ================================================== -->
+
+        <section
+            id="oneRepTool"
+            class="fitness-tool-section"
+        >
+
+            <div class="tool-section-heading">
+
+                <span class="section-label">
+                    FITNESS TOOL 06
+                </span>
+
+                <h2>
+                    One Rep <span>Max.</span>
+                </h2>
+
+                <p>
+                    Estimate your one-repetition maximum
+                    from a weight and repetition set.
+                </p>
+
+            </div>
+
+
+            <div class="fitness-form">
+
+                <div class="fitness-grid">
+
+                    <div class="fitness-field">
+
+                        <label>
+                            WEIGHT (KG)
+                        </label>
+
+                        <input
+                            id="oneRepWeight"
+                            type="number"
+                            class="number-input"
+                            placeholder="Weight lifted"
+                            min="1"
+                            max="1000"
+                            step="0.5"
+                        >
+
+                    </div>
+
+
+                    <div class="fitness-field">
+
+                        <label>
+                            REPETITIONS
+                        </label>
+
+                        <input
+                            id="oneRepReps"
+                            type="number"
+                            class="number-input"
+                            placeholder="Reps"
+                            min="1"
+                            max="30"
+                            step="1"
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <div class="radio-section">
+
+                    <span class="selector-title">
+                        FORMULA
+                    </span>
+
+                    <div class="radio-grid">
+
+                        <label class="radio-card">
+
+                            <input
+                                type="radio"
+                                name="oneRepFormula"
+                                value="epley"
+                                checked
+                            >
+
+                            <span class="radio-dot"></span>
+
+                            <span>
+                                Epley
+                                <small>
+                                    Classic formula
+                                </small>
+                            </span>
+
+                        </label>
+
+
+                        <label class="radio-card">
+
+                            <input
+                                type="radio"
+                                name="oneRepFormula"
+                                value="brzycki"
+                            >
+
+                            <span class="radio-dot"></span>
+
+                            <span>
+                                Brzycki
+                                <small>
+                                    Alternative estimate
+                                </small>
+                            </span>
+
+                        </label>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="fitness-actions">
+
+                <button
+                    id="oneRepCalculate"
+                    class="fitness-button"
+                    type="button"
+                >
+                    Calculate 1RM
+                </button>
+
+                <button
+                    id="oneRepClear"
+                    class="panel-action"
+                    type="button"
+                >
+                    Clear
+                </button>
+
+            </div>
+
+
+            <section class="fitness-result">
+
+                <span class="section-label">
+                    ESTIMATED ONE REP MAX
+                </span>
+
+                <div
+                    id="oneRepResult"
+                    class="fitness-result-number"
+                >
+                    —
+                </div>
+
+                <h2>
+                    kg
+                </h2>
+
+                <p id="oneRepMessage">
+                    Enter your weight and repetitions.
+                </p>
+
+            </section>
+
+
+            <section class="converter-info">
+
+                <div class="info-card">
+
+                    <span class="section-label">
+                        TRAINING TABLE
+                    </span>
+
+                    <h2>
+                        Estimated
+                        <span>
+                            training percentages.
+                        </span>
+                    </h2>
+
+
+                    <div class="supported-bases">
+
+                        <span id="percent90">
+                            90% — —
+                        </span>
+
+                        <span id="percent80">
+                            80% — —
+                        </span>
+
+                        <span id="percent70">
+                            70% — —
+                        </span>
+
+                        <span id="percent60">
+                            60% — —
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+
+    <footer class="footer">
+
+        <div class="footer-inner">
+
+            <div class="footer-brand">
+
+                <span class="logo-mark">
+                    C
+                </span>
+
+                <span>
+                    Cosmo<span class="logo-slash">//</span>Convert
+                </span>
+
+            </div>
+
+            <p>
+                Convert anything. Calculate everything.
+            </p>
+
+            <span class="footer-copy">
+                © 2026 Cosmo//Convert
+            </span>
+
+        </div>
+
+    </footer>
+
+
+    <script src="../js/app.js"></script>
+    <script src="../js/fitness.js"></script>
+
+</body>
+
+</html>

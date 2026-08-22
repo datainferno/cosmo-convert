@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Crypto Converter — Cosmo//Convert</title>
+	<meta name="description" content="Convert cryptocurrencies with Cosmo//Convert using live crypto market data. Compare Bitcoin, Ethereum, Solana and more against major currencies.">
+
+	<meta name="keywords" content="crypto converter, cryptocurrency converter, Bitcoin converter, Ethereum converter, crypto exchange rates">
+
+	<meta name="robots" content="index, follow">
+
+    <!-- Google Font -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+
+    <!-- Global CSS -->
+
+    <link
+        rel="stylesheet"
+        href="../css/style.css"
+    >
+
+
+    <!-- Converter CSS -->
+
+    <link
+        rel="stylesheet"
+        href="../css/converter.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- =====================================================
+         AMBIENT BACKGROUND
+    ====================================================== -->
+
+    <div class="ambient ambient-one"></div>
+
+    <div class="ambient ambient-two"></div>
+
+    <div class="ambient ambient-three"></div>
+
+
+
+    <!-- =====================================================
+         NAVBAR
+    ====================================================== -->
+
+    <header class="navbar">
+
+        <div class="nav-container">
+
+
+            <!-- LOGO -->
+
+            <a
+                href="../index.html"
+                class="logo"
+            >
+
+                <span class="logo-mark">
+                    C
+                </span>
+
+                <span>
+                    Cosmo<span class="logo-slash">//</span>Convert
+                </span>
+
+            </a>
+
+
+
+            <!-- NAVIGATION -->
+
+            <nav class="nav-links">
+
+                <a href="../index.html">
+                    Home
+                </a>
+
+                <a href="../index.html#tools">
+                    Tools
+                </a>
+
+                <a href="../index.html#popular">
+                    Popular
+                </a>
+
+            </nav>
+
+
+
+            <!-- NAV ACTIONS -->
+
+            <div class="nav-actions">
+
+                <button
+                    class="nav-icon"
+                    aria-label="Search"
+                    type="button"
+                >
+
+                    <svg viewBox="0 0 24 24">
+
+                        <circle
+                            cx="11"
+                            cy="11"
+                            r="6.5"
+                        ></circle>
+
+                        <path
+                            d="M16 16L21 21"
+                        ></path>
+
+                    </svg>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =====================================================
+         MAIN
+    ====================================================== -->
+
+    <main class="converter-page">
+
+
+        <!-- =================================================
+             HERO
+        ================================================== -->
+
+        <section class="converter-hero">
+
+
+            <!-- BREADCRUMB -->
+
+            <div class="converter-breadcrumb">
+
+                <a href="../index.html">
+                    Cosmo//Convert
+                </a>
+
+                <span>/</span>
+
+                <span>
+                    Crypto
+                </span>
+
+            </div>
+
+
+
+            <!-- LABEL -->
+
+            <div class="converter-label">
+
+                <span class="eyebrow-dot"></span>
+
+                CRYPTO CONVERTER
+
+            </div>
+
+
+
+            <!-- TITLE -->
+
+            <h1>
+
+                Crypto
+                <span>Converter.</span>
+
+            </h1>
+
+
+
+            <!-- DESCRIPTION -->
+
+            <p>
+
+                Convert cryptocurrencies and compare their
+                current market value against global fiat currencies.
+
+            </p>
+
+        </section>
+
+
+
+        <!-- =================================================
+             CONVERTER WORKSPACE
+        ================================================== -->
+
+        <section class="converter-workspace">
+
+
+            <!-- =================================================
+                 FROM PANEL
+            ================================================== -->
+
+            <div class="number-panel">
+
+
+                <div class="panel-header">
+
+                    <div>
+
+                        <span class="panel-label">
+                            FROM
+                        </span>
+
+                        <strong id="fromName">
+                            Bitcoin
+                        </strong>
+
+                    </div>
+
+
+                    <div
+                        class="base-indicator"
+                        id="fromUnit"
+                    >
+                        BTC
+                    </div>
+
+                </div>
+
+
+
+                <!-- INPUT -->
+
+                <input
+                    type="text"
+                    id="fromInput"
+                    class="number-input"
+                    placeholder="Enter an amount..."
+                    inputmode="decimal"
+                    autocomplete="off"
+                    spellcheck="false"
+                >
+
+
+
+                <!-- FOOTER -->
+
+                <div class="panel-footer">
+
+                    <span id="inputStatus">
+                        Waiting for input
+                    </span>
+
+
+                    <button
+                        id="clearButton"
+                        class="panel-action"
+                        type="button"
+                    >
+                        Clear
+                    </button>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 SWAP
+            ================================================== -->
+
+            <div class="swap-container">
+
+                <button
+                    id="swapButton"
+                    class="swap-button"
+                    type="button"
+                    aria-label="Swap assets"
+                >
+
+                    <span>
+                        ⇅
+                    </span>
+
+                </button>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 TO PANEL
+            ================================================== -->
+
+            <div class="number-panel result-panel">
+
+
+                <div class="panel-header">
+
+                    <div>
+
+                        <span class="panel-label">
+                            TO
+                        </span>
+
+                        <strong id="toName">
+                            US Dollar
+                        </strong>
+
+                    </div>
+
+
+                    <div
+                        class="base-indicator"
+                        id="toUnit"
+                    >
+                        USD
+                    </div>
+
+                </div>
+
+
+
+                <!-- RESULT -->
+
+                <div
+                    id="resultOutput"
+                    class="number-result"
+                >
+
+                    <span class="result-placeholder">
+                        Result will appear here
+                    </span>
+
+                </div>
+
+
+
+                <!-- FOOTER -->
+
+                <div class="panel-footer">
+
+                    <span id="resultStatus">
+                        No result
+                    </span>
+
+
+                    <button
+                        id="copyButton"
+                        class="panel-action"
+                        type="button"
+                    >
+                        Copy
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             ASSET SELECTORS
+        ================================================== -->
+
+        <section class="base-selector-section">
+
+
+            <!-- =================================================
+                 INPUT ASSET
+            ================================================== -->
+
+            <div class="selector-group">
+
+                <span class="selector-title">
+                    INPUT ASSET
+                </span>
+
+
+                <div
+                    class="base-options"
+                    id="fromOptions"
+                >
+
+
+                    <button
+                        class="base-option active"
+                        data-unit="bitcoin"
+                        type="button"
+                    >
+                        <span>BTC</span>
+                    </button>
+
+
+                    <button
+                        class="base-option"
+                        data-unit="ethereum"
+                        type="button"
+                    >
+                        <span>ETH</span>
+                    </button>
+
+
+                    <button
+                        class="base-option"
+                        data-unit="solana"
+                        type="button"
+                    >
+                        <span>SOL</span>
+                    </button>
+
+
+                    <button
+                        class="base-option"
+                        data-unit="tether"
+                        type="button"
+                    >
+                        <span>USDT</span>
+                    </button>
+
+
+                    <button
+                        class="base-option"
+                        data-unit="binancecoin"
+                        type="button"
+                    >
+                        <span>BNB</span>
+                    </button>
+
+
+                    <button
+                        class="base-option"
+                        data-unit="usd-coin"
+                        type="button"
+                    >
+                        <span>USDC</span>
+                    </button>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 OUTPUT ASSET
+            ================================================== -->
+
+            <div class="selector-group">
+
+                <span class="selector-title">
+                    OUTPUT ASSET
+                </span>
+
+
+                <div
+                    class="base-options"
+                    id="toOptions"
+                >
+
+
+                    <button
+                        class="base-option"
+                        data-unit="bitcoin"
+                        type="button"
+                    >
+                        <span>BTC</span>
+                    </button>
+
+
+                    <button
+                        class="base-option"
+                        data-unit="ethereum"
+                        type="button"
+                    >
+                        <span>ETH</span>
+                    </button>
+
+
+                    <button
+                        class="base-option"
+                        data-unit="solana"
+                        type="button"
+                    >
+                        <span>SOL</span>
+                    </button>
+
+
+                    <button
+                        class="base-option active"
+                        data-unit="usd"
+                        type="button"
+                    >
+                        <span>USD</span>
+                    </button>
+
+
+                    <button
+                        class="base-option"
+                        data-unit="eur"
+                        type="button"
+                    >
+                        <span>EUR</span>
+                    </button>
+
+
+                    <button
+                        class="base-option"
+                        data-unit="gbp"
+                        type="button"
+                    >
+                        <span>GBP</span>
+                    </button>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 MORE ASSETS
+            ================================================== -->
+
+            <div class="more-units">
+
+
+                <button
+                    class="more-units-toggle"
+                    id="moreUnitsToggle"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="moreUnitsPanel"
+                >
+
+                    <span class="more-units-title">
+
+                        <span class="more-units-plus">
+                            +
+                        </span>
+
+                        MORE ASSETS
+
+                    </span>
+
+
+                    <span class="more-units-arrow">
+                        ↓
+                    </span>
+
+                </button>
+
+
+
+                <!-- =================================================
+                     EXPANDABLE PANEL
+                ================================================== -->
+
+                <div
+                    class="more-units-panel"
+                    id="moreUnitsPanel"
+                >
+
+
+                    <!-- SEARCH -->
+
+                    <div class="currency-search">
+
+                        <input
+                            type="search"
+                            id="cryptoSearch"
+                            placeholder="Search coin..."
+                            autocomplete="off"
+                        >
+
+                    </div>
+
+
+
+                    <!-- =================================================
+                         CRYPTO LIST
+                    ================================================== -->
+
+                    <div class="extended-unit-group">
+
+                        <span class="extended-unit-title">
+                            CRYPTOCURRENCIES
+                        </span>
+
+
+                        <div
+                            class="extended-unit-options"
+                            id="cryptoList"
+                        >
+
+                            <span class="currency-loading">
+                                Loading assets...
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- =================================================
+                         ACTION MENU
+                    ================================================== -->
+
+                    <div
+                        class="unit-action-menu"
+                        id="unitActionMenu"
+                    >
+
+
+                        <div class="unit-action-header">
+
+                            <span id="selectedUnitName">
+                                Asset
+                            </span>
+
+
+                            <button
+                                class="unit-action-close"
+                                id="unitActionClose"
+                                type="button"
+                                aria-label="Close"
+                            >
+                                ×
+                            </button>
+
+                        </div>
+
+
+
+                        <div class="unit-action-buttons">
+
+
+                            <button
+                                id="useAsFrom"
+                                type="button"
+                            >
+
+                                <span>
+                                    FROM
+                                </span>
+
+                                <small>
+                                    Use as input
+                                </small>
+
+                            </button>
+
+
+
+                            <button
+                                id="useAsTo"
+                                type="button"
+                            >
+
+                                <span>
+                                    TO
+                                </span>
+
+                                <small>
+                                    Use as output
+                                </small>
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             MARKET INFORMATION
+        ================================================== -->
+
+        <section class="converter-info">
+
+
+            <!-- MARKET CARD -->
+
+            <div class="info-card">
+
+                <span class="section-label">
+                    MARKET DATA
+                </span>
+
+
+                <h2>
+
+                    Crypto prices.
+                    <span>Live market data.</span>
+
+                </h2>
+
+
+                <p>
+
+                    Cosmo//Convert uses cryptocurrency market data
+                    to calculate conversions between digital
+                    assets and supported fiat currencies.
+
+                </p>
+
+            </div>
+
+
+
+            <!-- STATUS -->
+
+            <div class="info-card">
+
+                <span class="section-label">
+                    MARKET STATUS
+                </span>
+
+
+                <div class="supported-bases">
+
+                    <span id="marketPrice">
+                        PRICE — —
+                    </span>
+
+                    <span id="marketChange">
+                        24H — —
+
+                    </span>
+
+                    <span id="marketCap">
+                        MARKET CAP — —
+
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+
+    <footer class="footer">
+
+        <div class="footer-inner">
+
+
+            <div class="footer-brand">
+
+                <span class="logo-mark">
+                    C
+                </span>
+
+
+                <span>
+                    Cosmo<span class="logo-slash">//</span>Convert
+                </span>
+
+            </div>
+
+
+            <p>
+                Convert anything. Calculate everything.
+            </p>
+
+
+            <span class="footer-copy">
+                © 2026 Cosmo//Convert
+            </span>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+    ====================================================== -->
+
+    <script src="../js/app.js"></script>
+
+    <script src="../js/crypto.js"></script>
+
+
+</body>
+
+</html>
